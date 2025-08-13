@@ -102,3 +102,8 @@
     </footer>
 </body>
 </html>
+<div class="product">
+    <img src="pull_taille_unique.jpg" alt="Pull taille unique" class="product-image">
+    <h3>Pull taille unique</h3>
+    <p class="price">10,00 €</p>
+</div>
