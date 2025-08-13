@@ -94,6 +94,11 @@
                 <p class="price">15 €</p>
                 <p><a href="https://www.vinted.fr" target="_blank">Voir sur Vinted</a></p>
             </div>
+<div class="product">
+    <img src="pull_taille_unique.jpg" alt="Pull taille unique" class="product-image">
+    <h3>Pull taille unique</h3>
+    <p class="price">10,00 €</p>
+</div>
         </section>
     </main>
 
@@ -102,8 +107,4 @@
     </footer>
 </body>
 </html>
-<div class="product">
-    <img src="pull_taille_unique.jpg" alt="Pull taille unique" class="product-image">
-    <h3>Pull taille unique</h3>
-    <p class="price">10,00 €</p>
-</div>
+
