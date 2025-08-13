@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>LV MOOD – Vêtements & Neuf</title>
+<meta name="description" content="LV MOOD : vêtements seconde main et articles neufs. Paiement et envoi via Vinted."/>
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+:root{--bg:#0b0b0c;--muted:#8b8b8f;--card:#141416;--surface:#1b1c1f;--text:#f3f3f5;--accent:#3dd6c6;--accent2:#66a6ff;--r:14px;--sh:0 10px 25px rgba(0,0,0,.35)}
+body{background:radial-gradient(1200px 800px at 10% 10%,#131316,#0b0b0c);color:var(--text)}
+.header{position:sticky;top:0;z-index:10;backdrop-filter:blur(8px);background:rgba(13,13,15,.6);border-bottom:1px solid rgba(255,255,255,.06)}
+.container{max-width:1100px;margin:0 auto;padding:16px}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:160px;height:38px;border-radius:10px;background:#0f0f12;display:grid;place-items:center;
+background-image:linear-gradient(135deg, rgba(61,214,198,.15), rgba(102,166,255,.15));box-shadow:var(--sh);border:1px solid rgba(255,255,255,.06)}
+.logo b{letter-spacing:3px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{padding:28px 16px 12px}
+.hero h1{margin:0 0 8px 0;font-size:clamp(24px,3.5vw,38px)}
+.hero p{margin:0;color:var(--muted)}
+.badge{padding:6px 10px;border-radius:999px;background:#22242a;color:#fff;font-size:12px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.controls{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;margin:16px 0 10px}
+@media(max-width:780px){.controls{grid-template-columns:1fr 1fr}.search{grid-column:span 2}}
+.controls input,.controls select{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:var(--surface);color:var(--text)}
+.price-range{display:flex;gap:10px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
+@media(max-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,#18191d,#121316);border:1px solid rgba(255,255,255,.06);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:4/5;background:#0f1013;width:100%}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card-body{padding:12px;display:grid;gap:6px}
+.title{font-weight:600}.meta{color:var(--muted);font-size:14px}.price{font-size:18px;font-weight:700}
+.actions{display:flex;gap:8px;margin-top:4px}
+.btn{flex:1;padding:10px 12px;border-radius:10px;border:0;cursor:pointer;color:#fff}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.btn.secondary{background:#24262d}
+.footer{color:var(--muted);padding:30px 16px 40px;text-align:center}
+.modal{position:fixed;inset:0;display:none;place-items:center;background:rgba(0,0,0,.6)}
+.modal.open{display:grid}
+.modal-content{width:min(860px,92vw);background:#111215;border:1px solid rgba(255,255,255,.08);border-radius:16px;overflow:hidden;box-shadow:var(--sh)}
+.modal-main{display:grid;grid-template-columns:1fr 1fr}
+@media(max-width:800px){.modal-main{grid-template-columns:1fr}}
+.modal-img{background:#0c0d10}.modal-img img{width:100%;height:100%;object-fit:cover;display:block}
+.modal-body{padding:16px;display:grid;gap:10px}
+.modal-close{position:absolute;top:12px;right:12px;background:#22242a;border:0;color:#fff;border-radius:10px;padding:8px 10px;cursor:pointer}
+.link{color:var(--accent);text-decoration:none}
+.small{font-size:12px;color:var(--muted)}
+.badges .chip{border:0;padding:8px 12px;border-radius:12px;background:#202126;color:var(--text);cursor:pointer}
+.badges .chip.active{outline:2px solid var(--accent)}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:16px">
+    <a class="brand" href="#"><div class="logo"><b>LV&nbsp;MOOD</b></div></a>
+    <nav style="display:flex;gap:14px;align-items:center">
+      <a class="link" href="#catalogue">Catalogue</a>
+      <a class="link" href="#contact">Contact</a>
+      <a class="link" target="_blank" rel="noopener" href="https://www.vinted.fr/member/000000-exemple">Vinted</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero container">
+  <h1>Bienvenue chez LV MOOD ✨</h1>
+  <p>Vêtements de tous les jours, style bohème, et articles <strong>neufs</strong>. Paiement & envoi 100% sécurisés via Vinted.</p>
+  <div class="badges" style="margin-top:12px">
+    <span class="badge">Envoi rapide</span><span class="badge">Réductions sur lot</span><span class="badge">Belgique · Overijse</span>
+  </div>
+</section>
+
+<main id="catalogue" class="container">
+  <div class="controls">
+    <input id="q" class="search" type="search" placeholder="Rechercher (ex: robe, Zara, M, neuf)">
+    <select id="cat"><option value="">Catégorie</option><option>Robes</option><option>Tops</option><option>Pantalons</option><option>Shorts</option><option>Chaussures</option><option>Manteaux</option><option>Vestes</option><option>Sacs</option></select>
+    <select id="size"><option value="">Taille</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>TU</option><option>36</option><option>38</option><option>39</option></select>
+    <div class="price-range"><input id="min" type="number" inputmode="decimal" placeholder="€ min"><input id="max" type="number" inputmode="decimal" placeholder="€ max"></div>
+  </div>
+
+  <div class="badges">
+    <button class="chip active" data-cond="" onclick="setCond(this)">Tout</button>
+    <button class="chip" data-cond="Neuf avec étiquette" onclick="setCond(this)">Neuf (étiquette)</button>
+    <button class="chip" data-cond="Neuf sans étiquette" onclick="setCond(this)">Neuf</button>
+    <button class="chip" data-cond="Très bon état" onclick="setCond(this)">Très bon</button>
+    <button class="chip" data-cond="Bon état" onclick="setCond(this)">Bon</button>
+    <div style="margin-left:auto;display:flex;gap:8px">
+      <select id="sort" onchange="render()">
+        <option value="recent">Trier: Plus récents</option>
+        <option value="price-asc">Prix: croissant</option>
+        <option value="price-desc">Prix: décroissant</option>
+        <option value="brand">Marque A→Z</option>
+      </select>
+      <button class="btn secondary" onclick="resetFilters()">Réinitialiser</button>
+    </div>
+  </div>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+</main>
+
+<section id="contact" class="footer">
+  <p>Une question ? Écris-moi sur
+    <a class="link" target="_blank" rel="noopener" href="https://wa.me/32492768861">WhatsApp</a>
+    ou via <a class="link" target="_blank" rel="noopener" href="mailto:priscilya0306@gmail.com">email</a>.
+  </p>
+  <p class="small">Paiement et expédition via Vinted. Les liens sur les fiches redirigent vers l’annonce.</p>
+</section>
+
+<!-- Modal -->
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-content">
+    <button class="modal-close" onclick="toggleModal(false)" aria-label="Fermer">✕</button>
+    <div class="modal-main">
+      <div class="modal-img"><img id="mImg" alt=""/></div>
+      <div class="modal-body">
+        <h2 id="modalTitle" style="margin:0 0 6px 0;"></h2>
+        <div id="mMeta" class="meta"></div>
+        <div id="mNotes" class="small"></div>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <a id="mVinted" class="btn primary" target="_blank" rel="noopener">Voir sur Vinted</a>
+          <button class="btn secondary" onclick="toggleModal(false)">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const PRODUCTS = [
+  {id:"PINK-PULL",title:"Pull rose doux – coudes cœur strass",brand:"—",size:"M",condition:"Très bon état",price:18,category:"Tops",
+   image:"https://images.unsplash.com/photo-1520975938318-774b1bafeda1?auto=format&fit=crop&w=700&q=60",
+   link:"https://www.vinted.fr/member/000000-exemple",notes:"Maille moelleuse, détail strass 💖"},
+  {id:"ROBE-BLEUE",title:"Robe longue imprimé bleu style Méditerranée",brand:"—",size:"M",condition:"Neuf sans étiquette",price:39,category:"Robes",
+   image:"https://images.unsplash.com/photo-1520975661595-645c2a1f81b8?auto=format&fit=crop&w=700&q=60",
+   link:"https://www.vinted.fr/member/000000-exemple",notes:"Idéale été / vacances."},
+  {id:"ESPADRILLES",title:"Espadrilles dorées (boîte)",brand:"—",size:"39",condition:"Neuf avec étiquette",price:19,category:"Chaussures",
+   image:"https://images.unsplash.com/photo-1543326727-cf6c39c046b0?auto=format&fit=crop&w=700&q=60",
+   link:"https://www.vinted.fr/member/000000-exemple",notes:"Jamais portées ✨"},
+  {id:"ROBE-PULL",title:"Robe pull crème torsades décolleté V",brand:"—",size:"S/M",condition:"Très bon état",price:29,category:"Robes",
+   image:"https://images.unsplash.com/photo-1544441892-4280c10a39db?auto=format&fit=crop&w=700&q=60",
+   link:"https://www.vinted.fr/member/000000-exemple",notes:"Confort chic."},
+  {id:"BODY-NOIR",title:"Body noir volant",brand:"—",size:"S/M",condition:"Neuf sans étiquette",price:16,category:"Tops",
+   image:"https://images.unsplash.com/photo-1520975916098-3ad2c6b0fb9a?auto=format&fit=crop&w=700&q=60",
+   link:"https://www.vinted.fr/member/000000-exemple",notes:"Polyvalent, élégant."},
+  {id:"LEGGING",title:"Legging effet cuir noir",brand:"—",size:"M",condition:"Très bon état",price:12,category:"Pantalons",
+   image:"https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=60",
+   link:"https://www.vinted.fr/member/000000-exemple",notes:"Stretch & confortable."}
+];
+
+let DATA = PRODUCTS.map((p,i)=>({...p,_idx:i,_ts:Date.now()-i*1e6}));
+let activeCond = "";
+
+const els = {
+  grid: document.getElementById('grid'),
+  q: document.getElementById('q'),
+  cat: document.getElementById('cat'),
+  size: document.getElementById('size'),
+  min: document.getElementById('min'),
+  max: document.getElementById('max'),
+  sort: document.getElementById('sort'),
+  modal: document.getElementById('modal'),
+  mImg: document.getElementById('mImg'),
+  mTitle: document.getElementById('modalTitle'),
+  mMeta: document.getElementById('mMeta'),
+  mNotes: document.getElementById('mNotes'),
+  mVinted: document.getElementById('mVinted'),
+};
+
+['input','change'].forEach(ev=>{
+  els.q.addEventListener(ev, render);
+  els.cat.addEventListener(ev, render);
+  els.size.addEventListener(ev, render);
+  els.min.addEventListener(ev, render);
+  els.max.addEventListener(ev, render);
+});
+
+function setCond(btn){document.querySelectorAll('.badges .chip').forEach(b=>b.classList.remove('active'));btn.classList.add('active');activeCond=btn.dataset.cond||'';render()}
+function resetFilters(){els.q.value='';els.cat.value='';els.size.value='';els.min.value='';els.max.value='';activeCond='';document.querySelectorAll('.badges .chip')[0].classList.add('active');els.sort.value='recent';render()}
+
+function render(){
+  const q=els.q.value.trim().toLowerCase(),cat=els.cat.value,size=els.size.value,min=parseFloat(els.min.value||'0'),max=parseFloat(els.max.value||'9999');
+  let items = DATA.filter(p=>{
+    const okQ=!q||(p.title+' '+p.brand+' '+p.size+' '+p.condition+' '+p.category).toLowerCase().includes(q);
+    const okC=!cat||p.category===cat, okS=!size||p.size===size, okP=p.price>=min&&p.price<=max, okCond=!activeCond||p.condition===activeCond;
+    return okQ&&okC&&okS&&okP&&okCond;
+  });
+  switch(els.sort.value){case'price-asc':items.sort((a,b)=>a.price-b.price);break;case'price-desc':items.sort((a,b)=>b.price-a.price);break;case'brand':items.sort((a,b)=>String(a.brand).localeCompare(String(b.brand)));break;default:items.sort((a,b)=>b._ts-a._ts)}
+  els.grid.innerHTML = items.map(p=>`<article class="card" aria-label="${escapeHtml(p.title)}">
+    <a href="#" onclick="openModal('${p.id}');return false;" class="thumb"><img src="${p.image}" alt="${escapeHtml(p.title)}" loading="lazy"></a>
+    <div class="card-body">
+      <div class="title">${escapeHtml(p.title)}</div>
+      <div class="meta">${escapeHtml(p.brand)} • ${escapeHtml(p.size)} • ${escapeHtml(p.condition)}</div>
+      <div class="price">${p.price.toFixed(2)} €</div>
+      <div class="actions">
+        <a class="btn primary" target="_blank" rel="noopener" href="${p.link}">Acheter sur Vinted</a>
+        <button class="btn secondary" onclick="openModal('${p.id}')">Détails</button>
+      </div>
+    </div>
+  </article>`).join('');
+}
+function openModal(id){const p=DATA.find(x=>x.id===id);if(!p)return;els.mImg.src=p.image;els.mImg.alt=p.title;els.mTitle.textContent=p.title;els.mMeta.textContent=`${p.brand} • ${p.size} • ${p.condition} • ${p.price.toFixed(2)} €`;els.mNotes.textContent=p.notes||'';els.mVinted.href=p.link;toggleModal(true)}
+function toggleModal(open){els.modal.classList.toggle('open',!!open)}
+function escapeHtml(s=''){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleModal(false)});document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')toggleModal(false)});
+render();
+</script>
+</body>
+</html>
